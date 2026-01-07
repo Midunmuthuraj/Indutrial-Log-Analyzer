@@ -1,0 +1,8 @@
+2023-10-25 08:00:01 - INFO - System Boot: All modules loaded.
+2023-10-25 08:15:22 - INFO - Sensor_Thermal_1: 45.5C (Normal)
+2023-10-25 08:30:10 - WARNING - Sensor_Thermal_1: 75.2C (Above Threshold)
+2023-10-25 08:31:05 - WARNING - Fan_Speed: Increasing to Max RPM
+2023-10-25 08:35:00 - ERROR - Critical Overheat: Thermal_1 at 98.9C
+2023-10-25 08:35:01 - ERROR - Emergency Shutdown: Protocol Delta-9 initiated
+2023-10-25 08:40:45 - INFO - System Restart Attempt 1...
+2023-10-25 08:42:15 - ERROR - Database Timeout: Records not saved
